@@ -33,7 +33,7 @@
 | **[MediTouch](https://github.com/kaiumallimon/meditouch-user)** | Telemedicine & healthcare platform for doctor booking, video consults, e-pharmacy, and emergency support | Flutter, Dart, BLoC, Clean Architecture, FastAPI, MongoDB | [Mobile Repo](https://github.com/kaiumallimon/meditouch-user) · [Backend](https://github.com/kaiumallimon/meditouch-reform-backend) |
 | **[GadgetWizard](https://github.com/kaiumallimon/gadgetwizard)** | Tech e-commerce platform with product discovery, Stripe checkout, order tracking, and admin dashboard | Next.js 16, React 19, TypeScript, Tailwind v4, MySQL, Stripe | [Repo](https://github.com/kaiumallimon/gadgetwizard) |
 
-> **Open Source & Other Highlights:** Published Flutter UI packages ([`ios26_appbar`](https://github.com/kaiumallimon/ios26_appbar), [`ios26_bottom_navigationbar`](https://github.com/kaiumallimon/ios26_bottom_navigationbar)) and pharmaceutical supply-chain system ([`pharmbrew`](https://github.com/kaiumallimon/pharmbrew)).
+> **Open Source & Other Highlights:** Published Flutter UI packages ([`ios26_appbar`](https://github.com/kaiumallimon/ios26_appbar), [`ios26_bottom_navigationbar`](https://github.com/kaiumallimon/ios26_bottom_navigationbar)).
 
 ---
 
